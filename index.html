@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+</head>
+<body>
+	<label for="choseexpense">Choose Expense:</label>
+	<input list="expenses" id="choseexpense" type="text">
+	<datalist id="expenses">
+		<option value="Rent">
+		<option value="Utilities">
+		<option value="Groceries">
+		<option value="Transportation">
+		<option value="Entertainment">
+			
+	</datalist>
+
+			<label for="chosediscreption">Choose Discreption:</label>
+	       <input list="expenses2" id="chosediscreption" type="text">
+		   <datalist id="expenses2">
+		       <option value="Monthly Rent Payment">
+		       <option value="Electricity and Water Bills">
+		       <option value="Weekly Grocery Shopping">
+		       <option value="Public Transit Pass">
+		       <option value="Movie and Dining Out">
+
+					</datalist>
+
+
+
+		   <label for="chosecatagory">Choose Category:</label>
+	       <input list="category" id="chosecatagory" type="text">
+		   <datalist id="category">
+		       <option value="Housing">
+		       <option value="Utilities">
+		       <option value="Food">
+		       <option value="Transportation">
+		       <option value="Entertainment">
+					</datalist>
+
+					<button onclick="Addexpense()">Add Expense</button>
+                   
+					<ul id="expenseList"></ul>
+
+
+					<script src="index.js"></script>
+																 
+		
+
+
+	
+</body>
+</html>
